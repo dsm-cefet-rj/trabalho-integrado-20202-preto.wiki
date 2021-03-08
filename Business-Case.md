@@ -10,7 +10,7 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 
 Chegamos a um rendimento médio de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
 
-Após calculado o custo de aquisição de clientes, foi aplicado o rendimento médio ao numero de clientes multiplicado por uma estimativa de 15 acessos por cliente mensalmente. Resultando na estimativa de ganhos mensais.
+Após calculado o custo de aquisição de clientes, foi aplicado o rendimento médio ao numero de clientes multiplicado por uma estimativa de 15 acessos por mensais por cliente. Resultando na estimativa de ganhos mensais.
 
 - Despesas:
   - Funcionários;
