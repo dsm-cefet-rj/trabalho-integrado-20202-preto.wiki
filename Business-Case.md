@@ -25,12 +25,12 @@ Após definição de receitas e despesas, o VPL foi calculado.
 
 ## Período de Retorno 
 
-- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 22 meses, o que o torna viável. 
+- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 23 meses, o que o torna viável. 
 
  
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,7. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
+- Obtivemos um Índice de Benefício Custo 1,35. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
 
 
 ## Benefícios  
