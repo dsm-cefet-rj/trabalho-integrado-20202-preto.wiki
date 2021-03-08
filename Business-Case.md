@@ -24,7 +24,7 @@ Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seg
  
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,65, assegurando que este projeto obterá retornos além do montante investido. 
+- Obtivemos um Índice de Benefício Custo 1,7. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
 
 
 ## Benefícios  
