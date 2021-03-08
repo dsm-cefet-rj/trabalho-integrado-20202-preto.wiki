@@ -1,5 +1,3 @@
-# Business Case
-
 Planilha contendo todos os dados [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU_AFzLO2Wtw?e=5zZ8Mw).
 
 ## Valor Presente Líquido 
