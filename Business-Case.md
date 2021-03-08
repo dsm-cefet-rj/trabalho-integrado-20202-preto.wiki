@@ -17,7 +17,7 @@ Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seg
 
 ## Período de Retorno 
 
-- Com a projeção do fluxo de caixa, o projeto terá um retorno dentro de 21 meses, o que o torna viável. 
+- Com a projeção do fluxo de caixa, o projeto terá um retorno dentro de 22 meses, o que o torna viável. 
 
  
 
