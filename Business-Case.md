@@ -8,7 +8,7 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 - Ganhos:
   - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e em projeção de rendimento realizada [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/)); <img src="https://i.imgur.com/mnazV82.jpg" height="550px">
 
-Chegamos a um rendimento de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
+Chegamos a um rendimento de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
 
 - Despesas:
   - Funcionários;
