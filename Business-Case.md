@@ -5,7 +5,7 @@ Em um processo típico de adoção (ou compra) de um animalzinho, a pessoa teria
 ## Processo de Negócio Principal:
 Teremos dois processos principais, o do anunciante e o do consumidor. Tanto anunciante quanto consumidor irão criar um perfil seu (ou da sua empresa), informando nome, localidade, telefone, CPF ou CNPJ (comprovando sua identidade para evitar possíveis fraudes). O anunciante, em sequência, irá criar os anúncios dos animais disponíveis para adoção, informando o tipo de animal (cachorro, gato, pássaro, etc), a raça, a idade e o nome, inserindo imagens e uma descrição breve do animal. O consumidor por sua vez irá buscar anúncios podendo selecionar critérios de busca como tipo do animal, raça, localidade e idade, tudo isso na aba principal, onde se encontram todos os anúncios. Caso goste de algum, poderá abrir a página do anúncio clicando nela, sendo exibidos mais detalhes e informações tanto do animal quanto do anunciante. Em caso de escolha do animal para adoção, nesta mesma página, haverá um botão de Adotar, onde o consumidor iniciará uma conversa com o anunciante para discutir assuntos ou fazer perguntas. Por fim, após ambos entrarem em um consenso, ocorre a adoção e o anunciante irá retirar o anúncio do site, um formulário será preenchido e as informações finais como comprovante serão enviadas por email. Um perfil pode ser ambos, tanto consumidor quanto anunciante, alguém pode estar querendo adotar um gato e oferecer para adoção um pássaro por exemplo.
 
-<br/><br/><br/>
+<br/><br/>
 
 ## Benefícios  
 
@@ -13,12 +13,14 @@ Teremos dois processos principais, o do anunciante e o do consumidor. Tanto anun
 - Fácil acesso ao serviço de adoção pelo usuário. 
 - Diminuição de animais encontrados nas ruas. 
 
+<br/>
 
-# Riscos  
+## Riscos  
 
 - É comum o uso de aplicativos que tenham a mesma finalidade, tendo em si, um grande número de concorrentes. Sem um diferencial esse sistema de adoção seria só mais um nos dias de hoje. 
 - Baixas formas de lucro.
 
+<br/>
 
 ## Valor Presente Líquido 
 
@@ -44,10 +46,13 @@ Então tendo uma média de clientes mensais, foi aplicado o rendimento médio (0
 
 Após definição de receitas e despesas, o VPL foi calculado.
 
+<br/>
+
 ## Período de Retorno 
 
 - Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 24 meses, o que o torna viável. 
 
+<br/>
  
 ## Índice Benefício-Custo 
 
