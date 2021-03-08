@@ -1,9 +1,10 @@
-## Paw's Friends Business Case:
+## Paw's Friends 
+Objetivo: Auxiliar na adoção de um animal de estimação, tornando o processo mais fácil e simples.
+
+<br/>
+
+## Business Case:
 Em um processo típico de adoção (ou compra) de um animalzinho, a pessoa teria que pesquisar por canis, gatis ou petshops que proporcionam esse tipo de serviço, além de existir a necessidade de visitar esses locais para que seja realizada a escolha do seu companheiro. Contudo, grande parte das adoções de animais são realizadas em feiras locais ou por pessoas que resgatam um ou outro animalzinho, mas não podem ficar com ele. Dessa forma, encontrar um companheiro se torna um processo muito difícil ou com poucas escolhas. O Paw’s Friends tem como finalidade fazer essa ponte entre estabelecimentos ou pessoas com animais para adoção e pessoas que buscam um pet, facilitando a comunicação e expandindo as opções.
-
-
-## Processo de Negócio Principal:
-Teremos dois processos principais, o do anunciante e o do consumidor. Tanto anunciante quanto consumidor irão criar um perfil seu (ou da sua empresa), informando nome, localidade, telefone, CPF ou CNPJ (comprovando sua identidade para evitar possíveis fraudes). O anunciante, em sequência, irá criar os anúncios dos animais disponíveis para adoção, informando o tipo de animal (cachorro, gato, pássaro, etc), a raça, a idade e o nome, inserindo imagens e uma descrição breve do animal. O consumidor por sua vez irá buscar anúncios podendo selecionar critérios de busca como tipo do animal, raça, localidade e idade, tudo isso na aba principal, onde se encontram todos os anúncios. Caso goste de algum, poderá abrir a página do anúncio clicando nela, sendo exibidos mais detalhes e informações tanto do animal quanto do anunciante. Em caso de escolha do animal para adoção, nesta mesma página, haverá um botão de Adotar, onde o consumidor iniciará uma conversa com o anunciante para discutir assuntos ou fazer perguntas. Por fim, após ambos entrarem em um consenso, ocorre a adoção e o anunciante irá retirar o anúncio do site, um formulário será preenchido e as informações finais como comprovante serão enviadas por email. Um perfil pode ser ambos, tanto consumidor quanto anunciante, alguém pode estar querendo adotar um gato e oferecer para adoção um pássaro por exemplo.
 
 <br/><br/>
 
