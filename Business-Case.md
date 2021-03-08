@@ -1,5 +1,6 @@
 Planilha contendo todos os dados [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU_AFzLO2Wtw?e=5zZ8Mw).
 
+
 ## Valor Presente Líquido 
 
 O Valor Presente Líquido foi calculado da seguinte forma:  
@@ -15,15 +16,15 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 
 Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
 
+
 ## Período de Retorno 
 
-- Com a projeção do fluxo de caixa, o projeto terá um retorno dentro de 22 meses, o que o torna viável. 
+- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 22 meses, o que o torna viável. 
 
  
-
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,85, assegurando que este projeto obterá retornos além do montante investido. 
+- Obtivemos um Índice de Benefício Custo 1,65, assegurando que este projeto obterá retornos além do montante investido. 
 
 
 ## Benefícios  
@@ -31,6 +32,7 @@ Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seg
 - Crescimento do mercado durante a pandemia. 
 - Fácil acesso ao serviço de adoção pelo usuário. 
 - Diminuição de animais encontrados nas ruas. 
+
 
 # Riscos  
 
