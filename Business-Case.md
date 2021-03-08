@@ -34,7 +34,7 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 
 Chegamos a um rendimento médio de U$ 0,05004 por acesso. Então reduzimos para U$ 0,04 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
 
-Após calculado o custo de aquisição de clientes, foi aplicado um churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+Após calculado o custo de aquisição de clientes, foi aplicado um churn rate de 20% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
 
 Então tendo uma média de clientes mensais, foi aplicado o rendimento médio (0,04) ao numero de clientes multiplicado por uma estimativa de 15 acessos mensais por cliente. Resultando na estimativa de ganhos mensais.
 
