@@ -5,10 +5,12 @@ Planilha contendo todos os dados [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU
 
 O Valor Presente Líquido foi calculado da seguinte forma:  
 
-- Ganhos:
+- Receita:
   - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e em projeção de rendimento realizada [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/)); <img src="https://i.imgur.com/mnazV82.jpg" height="550px">
 
-Chegamos a um rendimento de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
+Chegamos a um rendimento médio de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
+
+Após calculado o custo de aquisição de clientes, foi aplicado o rendimento médio ao numero de clientes multiplicado por uma estimativa de 15 acessos por cliente mensalmente. Resultando na estimativa de ganhos mensais.
 
 - Despesas:
   - Funcionários;
@@ -16,8 +18,9 @@ Chegamos a um rendimento de 0,05004 por acesso. Então reduzimos para 0,04004 pa
   - Custo de aquisição do cliente;
   - Desenvolvimento do projeto (Tendo como base este [artigo](https://www.x-apps.com.br/quanto-custa-criar-um-app-para-sua-startup)). 
 
-Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+Para o cálculo das receita ainda foi aplicado um churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
 
+Após definição de receitas e despesas, o VPL foi calculado.
 
 ## Período de Retorno 
 
