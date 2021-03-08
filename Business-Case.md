@@ -10,7 +10,9 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 
 Chegamos a um rendimento médio de 0,05004 por acesso. Então reduzimos para 0,04004 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
 
-Após calculado o custo de aquisição de clientes, foi aplicado o rendimento médio ao numero de clientes multiplicado por uma estimativa de 15 acessos por mensais por cliente. Resultando na estimativa de ganhos mensais.
+Após calculado o custo de aquisição de clientes, foi aplicado um churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+
+Então tendo uma média de clientes mensais, foi aplicado o rendimento médio (0,04004) ao numero de clientes multiplicado por uma estimativa de 15 acessos mensais por cliente. Resultando na estimativa de ganhos mensais.
 
 - Despesas:
   - Funcionários;
@@ -18,7 +20,6 @@ Após calculado o custo de aquisição de clientes, foi aplicado o rendimento m�
   - Custo de aquisição do cliente;
   - Desenvolvimento do projeto (Tendo como base este [artigo](https://www.x-apps.com.br/quanto-custa-criar-um-app-para-sua-startup)). 
 
-Para o cálculo das receita ainda foi aplicado um churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
 
 Após definição de receitas e despesas, o VPL foi calculado.
 
