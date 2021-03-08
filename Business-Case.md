@@ -7,6 +7,19 @@ Teremos dois processos principais, o do anunciante e o do consumidor. Tanto anun
 
 <br/><br/><br/>
 
+## Benefícios  
+
+- Crescimento do mercado durante a pandemia. 
+- Fácil acesso ao serviço de adoção pelo usuário. 
+- Diminuição de animais encontrados nas ruas. 
+
+
+# Riscos  
+
+- É comum o uso de aplicativos que tenham a mesma finalidade, tendo em si, um grande número de concorrentes. Sem um diferencial esse sistema de adoção seria só mais um nos dias de hoje. 
+- Baixas formas de lucro.
+
+
 ## Valor Presente Líquido 
 
 ### Planilha contendo todos os dados <u> [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU_AFzLO2Wtw?e=5zZ8Mw.) </u>
@@ -33,22 +46,10 @@ Após definição de receitas e despesas, o VPL foi calculado.
 
 ## Período de Retorno 
 
-- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 22 meses, o que o torna viável. 
+- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 24 meses, o que o torna viável. 
 
  
 ## Índice Benefício-Custo 
 
 - Obtivemos um Índice de Benefício Custo 1,29. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
 
-
-## Benefícios  
-
-- Crescimento do mercado durante a pandemia. 
-- Fácil acesso ao serviço de adoção pelo usuário. 
-- Diminuição de animais encontrados nas ruas. 
-
-
-# Riscos  
-
-- É comum o uso de aplicativos que tenham a mesma finalidade, tendo em si, um grande número de concorrentes. Sem um diferencial esse sistema de adoção seria só mais um nos dias de hoje. 
-- Baixas formas de lucro.
