@@ -30,7 +30,7 @@ Após definição de receitas e despesas, o VPL foi calculado.
  
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,44. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
+- Obtivemos um Índice de Benefício Custo 1,43. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
 
 
 ## Benefícios  
