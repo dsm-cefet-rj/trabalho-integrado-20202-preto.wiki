@@ -1,0 +1,40 @@
+# Business Case
+
+Planilha contendo todos os dados [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU_AFzLO2Wtw?e=5zZ8Mw).
+
+## Valor Presente Líquido 
+
+O Valor Presente Líquido foi calculado da seguinte forma:  
+
+- Ganhos:
+  - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e nesta projeção de rendimento [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/));
+
+- Despesas:
+  - Funcionários;
+  - Hospedagem e domínio da aplicação;
+  - Custo de aquisição do cliente;
+  - Desenvolvimento do projeto (Tendo como base este [artigo](https://www.x-apps.com.br/quanto-custa-criar-um-app-para-sua-startup)). 
+
+Para o cálculo dos ganhos ainda foi aplicado uma churn rate de 10% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+
+## Período de Retorno 
+
+- Com a projeção do fluxo de caixa, o projeto terá um retorno dentro de 21 meses, o que o torna viável. 
+
+ 
+
+## Índice Benefício-Custo 
+
+- Obtivemos um Índice de Benefício Custo 1,85, assegurando que este projeto obterá retornos além do montante investido. 
+
+
+## Benefícios  
+
+- Crescimento do mercado durante a pandemia. 
+- Fácil acesso ao serviço de adoção pelo usuário. 
+- Diminuição de animais encontrados nas ruas. 
+
+# Riscos  
+
+- É comum o uso de aplicativos que tenham a mesma finalidade, tendo em si, um grande número de concorrentes. Sem um diferencial esse sistema de adoção seria só mais um nos dias de hoje. 
+- Baixas formas de lucro.
