@@ -1,4 +1,4 @@
-## Business Case:
+## Paw's Friends Business Case:
 Em um processo típico de adoção (ou compra) de um animalzinho, a pessoa teria que pesquisar por canis, gatis ou petshops que proporcionam esse tipo de serviço, além de existir a necessidade de visitar esses locais para que seja realizada a escolha do seu companheiro. Contudo, grande parte das adoções de animais são realizadas em feiras locais ou por pessoas que resgatam um ou outro animalzinho, mas não podem ficar com ele. Dessa forma, encontrar um companheiro se torna um processo muito difícil ou com poucas escolhas. O Paw’s Friends tem como finalidade fazer essa ponte entre estabelecimentos ou pessoas com animais para adoção e pessoas que buscam um pet, facilitando a comunicação e expandindo as opções.
 
 
