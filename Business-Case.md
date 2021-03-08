@@ -6,7 +6,7 @@ Planilha contendo todos os dados [aqui](https://1drv.ms/x/s!Ai7D1vgJ2kLTgtZlBGqU
 O Valor Presente Líquido foi calculado da seguinte forma:  
 
 - Ganhos:
-  - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e nesta projeção de rendimento [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/));
+  - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e em projeção de rendimento realizada [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/));
 
 - Despesas:
   - Funcionários;
