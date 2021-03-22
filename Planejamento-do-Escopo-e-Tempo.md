@@ -1,7 +1,7 @@
 # WBS (EAP)
 
-<img src="https://i.imgur.com/wmXNJvM.png" height="550px" />
+<img src="https://i.imgur.com/GtlLXah.png" height="700px" />
 
 # Cronograma
 
-<img src="https://i.imgur.com/ckE5DJC.png" />
+<img src="https://i.imgur.com/gSODBmL.png" width="1100px" />
