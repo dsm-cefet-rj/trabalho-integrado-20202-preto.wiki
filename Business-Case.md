@@ -32,14 +32,11 @@ O Valor Presente Líquido foi calculado da seguinte forma:
 - Receita:
   - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/))
 
-Chegamos a um CPM (Custo por Mil visualizações) de R$15, e um CPC (Custo por Clique) de R$0,93.
-
-Após calculado o custo de aquisição de clientes, utilizando o adsense keywords foi aplicado um churn rate de 35% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
-
-Então tendo uma média de usuários, aplicamos uma estimativa de 15 acessos mensais por cliente.
-
-Com isso em mãos e levando em conta uma média de 15% dos acessos seriam convertidos em cliques foi calculado:
-((média de acessos mensais) / 1000 * CPM) + ((média de acessos mensais) * 15% * CPC) = Ganho Mensal
+> Chegamos a um CPM (Custo por Mil visualizações) de R$15, e um CPC (Custo por Clique) de R$0,93.
+> Em seguida calculamos o custo de aquisição de clientes, utilizando o adsense keywords foi aplicado um churn rate de 35% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+> Então tendo uma média de usuários, aplicamos uma estimativa de 15 acessos mensais por cliente.
+> Com isso em mãos e levando em conta uma média de 15% dos acessos seriam convertidos em cliques foi calculado:
+> - ((média de acessos mensais) / 1000 * CPM) + ((média de acessos mensais) * 15% * CPC) = Ganho Mensal
 
 - Despesas:
   - Funcionários;
