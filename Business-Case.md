@@ -30,13 +30,16 @@ Em um processo típico de adoção (ou compra) de um animalzinho, a pessoa teria
 O Valor Presente Líquido foi calculado da seguinte forma:  
 
 - Receita:
-  - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) e em projeção de rendimento realizada [aqui](https://www.google.com/intl/pt-BR_br/adsense/start/)); <img src="https://i.imgur.com/mnazV82.jpg" height="550px">
+  - Google AdSense (Baseado neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/))
 
-Chegamos a um rendimento médio de U$ 0,05004 por acesso. Então reduzimos para U$ 0,04 para obter os resultados de um cenário pior, já que se trata de uma projeção que não irá refletir na realidade completamente.
+Chegamos a um CPM (Custo por Mil visualizações) de R$15, e um CPC (Custo por Clique) de R$0,93.
 
-Após calculado o custo de aquisição de clientes, foi aplicado um churn rate de 20% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
+Após calculado o custo de aquisição de clientes, utilizando o adsense keywords foi aplicado um churn rate de 35% ao mês (Seguindo indicado nos seguintes artigos: [1](https://blog.vindi.com.br/o-que-e-churn-rate/), [2](https://blog.vindi.com.br/media-de-churn-por-setor/)).
 
-Então tendo uma média de clientes mensais, foi aplicado o rendimento médio (0,04) ao numero de clientes multiplicado por uma estimativa de 15 acessos mensais por cliente. Resultando na estimativa de ganhos mensais.
+Então tendo uma média de usuários, aplicamos uma estimativa de 15 acessos mensais por cliente.
+
+Com isso em mãos e levando em conta uma média de 15% dos acessos seriam convertidos em cliques foi calculado:
+((média de acessos mensais) / 1000 * CPM) + ((média de acessos mensais) * 15% * CPC) = Ganho Mensal
 
 - Despesas:
   - Funcionários;
@@ -45,17 +48,17 @@ Então tendo uma média de clientes mensais, foi aplicado o rendimento médio (0
   - Desenvolvimento do projeto (Tendo como base este [artigo](https://www.x-apps.com.br/quanto-custa-criar-um-app-para-sua-startup)). 
 
 
-Após definição de receitas e despesas, o VPL foi calculado.
+Após definição de receitas e despesas e o fluxo de caixa, o VPL foi calculado.
 
 <br/>
 
 ## Período de Retorno 
 
-- Com a projeção do fluxo de caixa, o projeto terá o retorno do investimento inicial dentro de 24 meses, o que o torna viável. 
+- Com a projeção do fluxo de caixa, o projeto não terá o retorno do investimento inicial dentro de 24 meses. 
 
 <br/>
  
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,29. Deste modo assegurando que este projeto obterá retornos além do montante investido. 
+- Obtivemos um Índice de Benefício Custo 1,01. Deste modo assegurando que este projeto obterá retornos além do montante investido porém a um longo prazo. 
 
