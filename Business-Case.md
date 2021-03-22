@@ -57,5 +57,5 @@ Após definição de receitas e despesas e o fluxo de caixa, o VPL foi calculado
  
 ## Índice Benefício-Custo 
 
-- Obtivemos um Índice de Benefício Custo 1,01. Deste modo assegurando que este projeto obterá retornos além do montante investido porém a um longo prazo. 
+- Obtivemos um Índice de Benefício Custo 0,71. Deste modo avaliamos que este projeto não obterá retornos além do montante investido. O Tornando inviável.
 
