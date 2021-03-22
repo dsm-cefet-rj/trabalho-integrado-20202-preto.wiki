@@ -4,4 +4,4 @@
 
 # Cronograma
 
-<img src="https://i.imgur.com/gSODBmL.png" width="1100px" />
+<img src="https://i.imgur.com/gSODBmL.png" />
